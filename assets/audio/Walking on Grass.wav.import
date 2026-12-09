@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dlybqm1l7qwsg"
+path="res://.godot/imported/Walking on Grass.wav-a7464ff2804a2451ec710a14a2f99fa0.sample"
+
+[deps]
+
+source_file="res://assets/audio/Walking on Grass.wav"
+dest_files=["res://.godot/imported/Walking on Grass.wav-a7464ff2804a2451ec710a14a2f99fa0.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2
